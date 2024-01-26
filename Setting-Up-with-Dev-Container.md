@@ -47,3 +47,9 @@ Benefits of using dev containers:
 - Isolated environment: Prevents conflicts with system-wide dependencies.
 - Reproducible builds: Easily share and reproduce development environments.
 - Cross-platform development: Develop on different platforms without compatibility issues.
+
+
+
+Any additional VS Code extensions can be added by finding the Identifier. [Configuring Extensions](https://code.visualstudio.com/docs/editor/extension-marketplace#_configuring-extensions)
+<img width="300" alt="Screenshot 2024-01-26 at 15 08 08" src="https://github.com/ZanderCowboy/multichoice/assets/59666243/2b1a4cf9-c905-4029-92ac-46f9343bd610">
+
