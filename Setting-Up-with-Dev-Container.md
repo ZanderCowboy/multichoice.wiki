@@ -56,3 +56,29 @@ Any additional VS Code extensions can be added by finding the Identifier. [Confi
 
 # Container Features
 https://containers.dev/features
+
+# Troubleshooting:
+
+## Setting up Git
+### Trying to Push code
+```
+git push
+remote: Permission to <username>/<repository.git> denied to <some other username>.
+fatal: unable to access <https://github.com/username/repository.git>: The requested URL returned error: 403
+```
+
+- Check Current Remote URL: 
+```
+git remote -v
+```
+
+- Change Remote URL to SSH: 
+```
+git remote set-url origin git@github.com:<your-username>/<repository>.git
+```
+
+- Try Pushing Again: 
+```
+git push origin <branch-name>
+```
+
