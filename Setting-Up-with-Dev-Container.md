@@ -1,3 +1,5 @@
+Read up at [Create a development container](https://code.visualstudio.com/docs/devcontainers/create-dev-container)
+
 Prerequisites:
 
 Docker Desktop: Ensure it's installed and running on your MacBook. Download it from https://www.docker.com/products/docker-desktop/ if needed.
