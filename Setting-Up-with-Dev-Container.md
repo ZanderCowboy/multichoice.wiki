@@ -4,6 +4,8 @@ Docker Desktop: Ensure it's installed and running on your MacBook. Download it f
 
 VS Code: Have it installed along with the "Remote Development" [extension pack](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack).
 
+Read up on [Dev Containers Implementation](https://containers.dev/implementors/json_reference/)
+
 Steps:
 
 1. Open your Flutter project: In VS Code, open the root directory of your Flutter project.
