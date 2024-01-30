@@ -89,3 +89,6 @@ git push origin <branch-name>
 
 # Terminal Settings
 - [Terminal Appearance](https://code.visualstudio.com/docs/terminal/appearance)
+
+
+https://dev.to/deadlybyte/please-add-gitattributes-to-your-git-repository-1jld
