@@ -82,3 +82,6 @@ git remote set-url origin git@github.com:<your-username>/<repository>.git
 git push origin <branch-name>
 ```
 
+
+# Terminal Settings
+- [Terminal Appearance](https://code.visualstudio.com/docs/terminal/appearance)
