@@ -92,3 +92,7 @@ git push origin <branch-name>
 
 
 https://dev.to/deadlybyte/please-add-gitattributes-to-your-git-repository-1jld
+
+![image](https://github.com/ZanderCowboy/multichoice/assets/59666243/75bc2bcc-f128-40f5-8451-40bd6879b6f5)
+
+https://stackoverflow.com/a/74698437
