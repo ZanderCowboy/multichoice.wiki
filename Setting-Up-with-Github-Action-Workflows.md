@@ -17,3 +17,4 @@
 - [action-create-tag](https://github.com/rickstaa/action-create-tag?tab=readme-ov-file)
 - [update-pubspec-version](https://github.com/stikkyapp/update-pubspec-version)
 - [checkout](https://github.com/actions/checkout)
+- [upload-google-play](https://github.com/r0adkll/upload-google-play/)
